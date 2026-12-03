@@ -75,9 +75,7 @@
 <div align="center">
   <h2>📊 Estatísticas do GitHub</h2>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=vitoralmeidafrana&show_icons=true&hide_border=true&locale=pt-br&bg_color=1a1a1a&title_color=ffffff&text_color=c9c9c9&icon_color=7a7a7a" alt="Estatísticas do GitHub" />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vitoralmeidafrana&hide_border=true&bg_color=1a1a1a&color=c9c9c9&line=ffffff&point=7a7a7a&area=true&area_color=7a7a7a" alt="Gráfico de contribuições" />
+  <img src="https://streak-stats.demolab.com/?user=vitoralmeidafrana&locale=pt_BR&hide_border=true&background=1a1a1a&ring=ffffff&fire=7a7a7a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c9c9c9&sideLabels=c9c9c9&dates=7a7a7a&stroke=333333" alt="Sequência de contribuições" />
 </div>
 
 <!-- Rodapé -->
